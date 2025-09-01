@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HW 23.1</title>
+</head>
+<body>
+    <h1>Homework: 23.1</h1>
+    <p>
+    <pre>
+    <h2>Cтворення АПІ для TODO списку</h2>
+    За допомогою Node.js та Express створити API для TODO списку, яке буде включати в себе:
+
+    Create, Read, Update, Delete - методи
+    - Налаштування CORS
+    - Використання mongoDB
+    - Окрему папку з Front-end частиною, для роботи з API
+    </pre>
+    </p>
+    <hr>
+    <div class="container">
+        <h1>ToDoList</h1>
+        <form class="form js--form">
+            <input type="text" name="value" required class="form__input js--form__input">
+            <span class="form-error-msg">Назва завдання НЕ може бути порожньою</span>
+            <button class="form__btn">Додати</button>
+        </form>
+        <ul class="js--todos-wrapper">
+            <li class="todo-item">
+                <input type="checkbox">
+                <span class="todo-item__description">Text</span>
+                <button class="todo-item__delete">Видалити</button>
+            </li>
+            <li class="todo-item todo-item--checked">
+                <input type="checkbox">
+                <span class="todo-item__description">Text</span>
+                <button class="todo-item__delete">Видалити</button>
+            </li>
+        </ul>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"></script>
+      
+</body>
+</html>

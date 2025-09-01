@@ -1,0 +1,60 @@
+$font-def: Arial, Helvetica, sans-serif;
+$mrg-header: 6px 0;
+$bg-weather-block: beige;
+$weather-pad: 4px 24px 12px;
+
+body {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+p {
+    font-size: 20px;
+    margin: 9px 0;
+}
+
+pre {
+    font-size: large;
+    margin: 6px 0;
+}
+
+h1 {
+    margin: $mrg-header;
+    font-size: 24px;  
+}
+
+h2 {
+    font-family: $font-def;
+    margin: $mrg-header;
+    font-size: 18px;
+}
+
+.weather-block {
+    display: inline-flex;
+    background-color: $bg-weather-block;
+}
+
+.weather-widget {
+    padding: $weather-pad;
+}
+
+.weather-text-info {
+    padding: $weather-pad;
+    p {
+        font-size: 15px;
+        line-height: 1.5;
+        margin: 0;
+    }
+}
+
+.city-photo {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+}
+
+.weather-refresh-btn {
+    display: block;
+    cursor: pointer;
+    margin: 16px 60px;
+}
